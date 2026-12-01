@@ -1,37 +1,52 @@
-# Hello, my name is Mateus! Welcome everyone to my GitHub profile. 👋
-## I have a degree in computer engineering, a postgraduate degree in Mobile Devices, and I'm currently pursuing my second postgraduate degree in Cloud Computing!
+<h1 align="center">Hi, I'm Mateus Satiro 👋</h1>
 
+<p align="center">
+  <b>Full Stack Developer</b> · React · TypeScript · Node.js · Cloud
+</p>
 
-## Technologies and Tools
-   
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="40" heigh="40" />  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="40" heigh="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg"  width="40" heigh="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" width="40" heigh="40" />   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" width="40" heigh="40"/> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/redux/redux-original.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vuejs/vuejs-original.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original-wordmark.svg" width="40" heigh="40" />
-          
-          
-          
-         
-## I am learning
+<p align="center">
+  <a href="https://www.linkedin.com/in/mateussatiro" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:mateus.satiro2@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nextjs/nextjs-original.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original-wordmark.svg" width="40" heigh="40" /> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/django/django-plain-wordmark.svg" width="40" heigh="40" />
-          
-
-## Some things about me:
-- 📚 I've been studying NestJS with Prisma and Python with Django to improve my backend skills and cloud computing, which is the subject of my postgraduate studies :D
-
-- 🎮  I enjoy playing games and I'm passionate about animals, hence why I have 3!
-
-- ⚡ Fun fact: I'm an electronics technician and a black belt in kung fu (I'm an instructor)
-
-## Contacts:
-
-<div>
-<a href = "mateus.satiro2@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-<a href="https://www.linkedin.com/in/mateussatiro" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>   
-</div>
 ---
 
-<div>
-<a href="https://github.com/Raidro">
- <img height="180em" src="https://github-readme-stats.vercel.app/api?username=raidro&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
- <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raidro&layout=compact&langs_count=7&theme=dracula"/>
-</div>
+## 🧑‍💻 About me
 
+I'm a **Computer Engineer** with a postgraduate degree in **Mobile Development**, currently pursuing a second postgraduate degree in **Cloud Computing**. I build web and mobile applications end to end — from React front ends to Node.js APIs — and I'm expanding my backend and cloud skills.
+
+- 🔭 **Currently working on:** web applications with React, TypeScript and Node.js
+- 🌱 **Currently learning:** NestJS + Prisma, Python + Django and cloud architecture
+- 🎓 **Education:** B.Eng. in Computer Engineering · Postgrad in Mobile Development · Postgrad in Cloud Computing (in progress)
+- ⚡ **Fun fact:** I'm also an electronics technician and a kung fu black belt and instructor 🥋
+
+## 🛠️ Tech stack
+
+**Front end**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,vue,redux,ts,js,html,css" alt="Front-end technologies" />
+</p>
+
+**Back end & databases**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,prisma,python,django" alt="Back-end technologies" />
+</p>
+
+**Tools & testing**
+
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,jest,vscode" alt="Tools" />
+</p>
+
+## 📊 GitHub stats
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raidro&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Mateus's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raidro&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Top languages" />
+</p>
+
+## 📫 Let's connect
+
+I'm open to new opportunities and collaborations. The best way to reach me is on [LinkedIn](https://www.linkedin.com/in/mateussatiro) or by [email](mailto:mateus.satiro2@gmail.com).
