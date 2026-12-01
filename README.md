@@ -43,8 +43,8 @@ I'm a **Computer Engineer** with a postgraduate degree in **Mobile Development**
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=raidro&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Mateus's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raidro&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Top languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=raidro&show_icons=true&theme=dracula&include_all_commits=true&count_private=true&hide_border=true" alt="Mateus's GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=raidro&layout=compact&langs_count=7&theme=dracula&hide_border=true" alt="Top languages" />
 </p>
 
 ## 📫 Let's connect
